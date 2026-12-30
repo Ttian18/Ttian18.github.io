@@ -1,0 +1,149 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tina Zhang, Software Engineer</title>
+<meta name="description" content="Tina (Mutian) Zhang is a software engineer at Intuit (Credit Karma) who builds AI products and the evaluations that show whether they work.">
+<meta property="og:title" content="Tina Zhang, Software Engineer">
+<meta property="og:description" content="AI products, open source, and research on aging and health.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%231b3a6b'/%3E%3Cpath d='M8 9h16v4h-6v11h-4V13H8z' fill='white'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<nav aria-label="Sections"><div class="wrap">
+<a class="home" href="#top">Tina Zhang</a>
+<div class="links"><a href="#open-source">Open source</a><a href="#work">Work</a><a href="#projects">Projects</a><a href="#research">Research</a><a href="#contact">Contact</a></div>
+</div></nav>
+
+<main id="main" class="wrap">
+<header id="top">
+<h1>I build AI products, and the evaluations that show whether they really work.</h1>
+<p>I’m Tina Zhang, a software engineer at Intuit (Credit Karma) and a contributor to open-source AI agent tools. Before software, I studied aging and health at the University of Southern California, where I published as Mutian Zhang.</p>
+</header>
+
+<section id="open-source">
+<h2>Open source</h2>
+<div>
+<article>
+<h3><a href="https://github.com/aden-hive/hive">Hive</a></h3>
+<p class="meta">Contributor, February to March 2026. Python, MCP, pytest</p>
+<p>Hive is an open-source Python framework for running AI agents, with about 11,000 GitHub stars as of December 2026. Six of my pull requests have been merged, and four release notes credit me.</p>
+<ul class="prs">
+<li><a href="https://github.com/aden-hive/hive/pull/5171"><b>Intercom integration</b><span>Released in v0.6.1</span></a>
+<p>I proposed and built eight tools that let agents do customer support work: search and read conversations, look up contacts, add notes and tags, assign conversations, and list teams. It includes credential setup, a README, and unit tests.</p></li>
+<li><a href="https://github.com/aden-hive/hive/pull/4239"><b>Google Analytics 4 integration</b><span>Released in v0.6.1</span></a>
+<p>I proposed and built read-only access to website traffic, so agents can answer questions about it. Four tools cover custom reports, real-time visitors, top pages, and traffic sources, with a setup guide and 43 unit tests.</p></li>
+<li><a href="https://github.com/aden-hive/hive/pull/4451"><b>Multiline chat input and clipboard</b><span>Released in v0.4.4</span></a>
+<p>The terminal chat box held one line and dropped multi-line pastes. I replaced it with a multi-line editor and added clipboard support for Windows and a second option for Linux. The project has since retired this interface.</p></li>
+<li><a href="https://github.com/aden-hive/hive/pull/4930"><b>Newline key for more terminals</b><span>Released in v0.6.0</span></a>
+<p>While testing that change, I found that some terminals, including the one in VS Code, cannot tell Enter from Shift+Enter. I added Ctrl+J as another way to start a new line, with tests.</p></li>
+<li><a href="https://github.com/aden-hive/hive/pull/6855"><b>MCP connection guide</b><span>Released in v0.8.0</span></a>
+<p>The guide left out two supported connection types. I documented Unix sockets and SSE, with examples, advice on when to use each, and troubleshooting steps.</p></li>
+<li><a href="https://github.com/aden-hive/hive/pull/6857"><b>PDF resumes for the Job Hunter agent</b><span>Released in v0.8.0</span></a>
+<p>A small change that connects the framework’s PDF reader, so users can point to a file instead of pasting text.</p></li>
+</ul>
+</article>
+<article>
+<h3><a href="https://github.com/TINKPA/receipt-assistant">Receipt Assistant</a></h3>
+<p class="meta">Contributor, April to May 2026. TypeScript, React, Claude, Langfuse</p>
+<p>An open-source app that uses Claude to read receipts and store the results. I contributed nine merged pull requests across the backend and the web app. I replaced a three-step AI pipeline with a single background agent call, so people no longer wait on the upload screen. I also added merchant locations with Google Maps, tracing of the AI calls, and display of PDF receipts.</p>
+</article>
+</div>
+</section>
+
+<section id="work">
+<h2>Work</h2>
+<div>
+<article>
+<h3>Intuit (Credit Karma)</h3>
+<p class="meta">Software Engineer I, Oakland. November 2026 to present</p>
+<p>I work on the Insurance Marketplace, which matches Credit Karma members with insurance offers, using React, Next.js, TypeScript, and GraphQL.</p>
+</article>
+<article>
+<h3>Intuit</h3>
+<p class="meta">Software Engineer Intern, San Diego. June to September 2026</p>
+<p>I worked on Intuit Builder, a beta product that uses generative AI to create software from a customer’s description. I built an evaluation tool that uses a language model to check whether the AI did what the customer asked. I also worked with a senior engineer on faster rule-based checks, the first of which were merged after review.</p>
+</article>
+</div>
+</section>
+
+<section id="projects">
+<h2>Projects</h2>
+<div>
+<article>
+<h3>laiSpend</h3>
+<p class="meta">iPhone app, October 2025 to February 2026. SwiftUI, Python, FastAPI, PostgreSQL</p>
+<p>An app for tracking spending from receipt photos. The phone reads the text on the receipt, an AI model on the server turns it into a merchant, amount, category, and address, and you check the result before saving. It also handles several currencies, manual entry, and a map for each transaction. I wrote most of the app and the backend, working with two teammates. The code is private.</p>
+</article>
+<article>
+<h3>NextAI Finance</h3>
+<p class="meta">Web app, August to October 2025. TypeScript, React, Node.js, PostgreSQL</p>
+<p>The web app that came before laiSpend. It combines expense tracking with AI restaurant suggestions. I wrote most of the code, including much of the server, the database schema, and the restaurant recommendations. Teammates built features such as receipt upload and chart filtering.</p>
+</article>
+<article>
+<h3>Earlier course projects</h3>
+<p class="meta">December 2024 to March 2025</p>
+<p><b>Staybooking</b> is a Java and Spring Boot backend for a home-rental site, with login, listing photos, search by location, and booking. <b>Twitch+</b> is a Spring Boot and React app that searches Twitch, saves favorites, and recommends related content. <b>NextAI</b> answers questions about a PDF by text or voice, using LangChain.</p>
+</article>
+</div>
+</section>
+
+<section id="research">
+<h2>Research</h2>
+<div>
+<article>
+<p>From 2022 to 2024 I was a research assistant with Dr. Eileen Crimmins and Dr. Jennifer Ailshire at the USC|UCLA Center on Biodemography and Population Health. I studied health trends among older Americans, and health differences between the United States and China, using two large national surveys (HRS and CHARLS).</p>
+</article>
+<article>
+<h3>Journal articles</h3>
+<ul class="pubs">
+<li><a href="https://doi.org/10.1177/08982643241264587">Psychosocial Well-Being Differences Between the Young Old, Old-Old, and Oldest Old: A Global Comparison</a>
+<p>Burns, S. D., Crimmins, E. M., <b>Zhang, M.</b>, &amp; Ailshire, J. A. (2025). <i>Journal of Aging and Health</i>, 37(7–8), 453–467.</p>
+<p>We compared depression, loneliness, and happiness across older age groups in nine countries and regions, using survey data from 93,663 people.</p></li>
+<li><a href="https://doi.org/10.1080/13607863.2023.2213646">Social network and mental health of Chinese immigrants in affordable senior housing during the COVID-19 pandemic: a mixed-methods study</a>
+<p>Yu, K., Liang, J., Tung, Y.-H., <b>Zhang, M.</b>, Wu, S., &amp; Chi, I. (2023). <i>Aging &amp; Mental Health</i>, 27(10), 1956–1964.</p></li>
+</ul>
+</article>
+<article>
+<h3>Conference abstracts and posters</h3>
+<ul class="pubs">
+<li><a href="https://doi.org/10.1093/geroni/igad104.2500">Cross-Country Comparisons of Functioning and Cardiovascular Risks in Older Adults</a>
+<p>First author. Gerontological Society of America, 2023.</p></li>
+<li><a href="https://doi.org/10.1093/geroni/igac059.2364">A Scoping Review of How Nursing Home Staffing Levels and Quality of Care Are Measured</a>
+<p>First author. Gerontological Society of America, 2022.</p></li>
+<li><a href="https://doi.org/10.1093/geroni/igac059.849">Does Race Matter in Health Messaging? Impact of Race Concordance on Palliative Care Knowledge Score</a>
+<p>Second author. Gerontological Society of America, 2022.</p></li>
+<li><a href="https://doi.org/10.1093/geroni/igac059.248">Social Network and Mental Health of Older Chinese Immigrants in Affordable Senior Housing During the COVID-19 Pandemic</a>
+<p>Co-author. Gerontological Society of America, 2022.</p></li>
+<li><span>Ten-Year Trends in Physical Performance Among Older Americans</span>
+<p>First author. Population Association of America, 2023.</p></li>
+<li><span>Psychosocial Well-being Among the Oldest Old: Exploring Differences Between Middle- and High-Income Countries</span>
+<p>Co-author. Population Association of America, 2023.</p></li>
+</ul>
+</article>
+</div>
+</section>
+
+<section id="education">
+<h2>Education</h2>
+<div>
+<dl>
+<div><dt>Trine University</dt><dd>Master of Science in Information Studies, expected summer 2028</dd></div>
+<div><dt>University of Southern California</dt><dd>Ph.D. coursework in Gerontology, 2021 to 2024<br>M.S. in Gerontology, 2019 to 2021, with a merit scholarship</dd></div>
+<div><dt>Hunan University of Commerce</dt><dd>Bachelor’s degree in Finance, 2014 to 2018</dd></div>
+</dl>
+<p>At USC I was a senator in the Graduate Student Government, mentored first-year and international Ph.D. students, and reviewed conference abstracts for the Gerontological Society of America.</p>
+</div>
+</section>
+
+<section id="contact">
+<h2>Contact</h2>
+<div>
+<p class="contact"><a href="mailto:ttianccong@gmail.com">ttianccong@gmail.com</a><a href="https://github.com/Ttian18">GitHub</a></p>
+</div>
+</section>
+</main>
+</body>
+</html>
